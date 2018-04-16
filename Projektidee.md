@@ -8,3 +8,6 @@ Nach 500 Metern kommt die nächste Tankstelle mit einem niedrigeren Preis. Ralf 
 Anhand der Daten des Benutzers (Standort, benötigter Kraftstoff) schickt der Dienstnutzer eine Anfrage an den Dienstgeber. 
 ### Dienstgeber
 Dieser wertet die Daten aus und ermittelt das Ergebnis (Tankstelle), das die Anforderung bestmöglichst erfüllt. Das Ergebnis wird als Response an den Dienstnutzer zurückgeschickt und dem Benutzer ausgegeben.
+
+## Domänenmodell
+![Domänenmodell]( WBA2SS18HeuserBalzerRutsch/Planung/Domänenmodell.png )
