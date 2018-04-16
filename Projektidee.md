@@ -10,4 +10,4 @@ Anhand der Daten des Benutzers (Standort, benötigter Kraftstoff) schickt der Di
 Dieser wertet die Daten aus und ermittelt das Ergebnis (Tankstelle), das die Anforderung bestmöglichst erfüllt. Das Ergebnis wird als Response an den Dienstnutzer zurückgeschickt und dem Benutzer ausgegeben.
 
 ## Domänenmodell
-![Domänenmodell]( WBA2SS18HeuserBalzerRutsch/Planung/Domänenmodell.png )
+![Domänenmodell]( https://raw.githubusercontent.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/master/Planung/Dom%C3%A4nenmodell.png )
