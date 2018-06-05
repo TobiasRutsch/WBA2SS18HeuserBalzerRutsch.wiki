@@ -6,7 +6,8 @@
 | POST | /favtank/  | Fügt eine Tankstelle der Favoritenliste hinzu | json (Geänderte Daten zur Kontrolle) | json (NutzerID zur Identifizierung der Liste & Daten zur Identifizierung der Tankstelle) |
 | PUT | /favtank/  | Ändert die Favoritenliste  | json (Geänderte Daten zur Kontrolle) | json (NutzerID zur Identifizierung der Liste & Änderungsdaten) |
 | DEL | /favtank/  | Löscht eine Tankstelle aus der Favoritenliste | json (Geänderte Daten zur Kontrolle) | json (NutzerID zur Identifizierung der Liste & Daten zur Identifizierung der Tankstelle) |
-| GET| /distance/  | Gibt Länge der Straßenstrecke zwischen dem Tandort und einer Tankstelle aus | json | json (Standort & Daten zur Identifizierung der Tankstelle) |
+| GET| /distance/  | Gibt Länge der Straßenstrecke zwischen dem Standort und einer Tankstelle aus | json | json (Standort & Daten zur Identifizierung der Tankstelle) |
+| GET| /price/  | Gibt die Preisdaten einer Tankstelle aus (Literpreis, Distanz, Anfahrtskosten usw.)| json | json (Standort & Daten zur Identifizierung der Tankstelle) |
 
 HTTP Status Codes:
 
