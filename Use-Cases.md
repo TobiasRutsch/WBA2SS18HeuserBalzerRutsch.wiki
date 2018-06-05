@@ -15,10 +15,9 @@ Ein Benutzer möchte eine Liste erstellen, in der eine kurze Übersicht über ei
 1. Jedem Dienstnutzer wird eine ID zugewiesen über die der Benutzer Zugriff auf seine eigene Liste hat.
 2. Mit der ID und den Daten der Tankstelle, die hinzugefügt werden soll wird eine POST-Anfrage an den Dienstgeber gestellt.
 3. Dieser überprüft ob bereits eine Favoritenliste zur übermittelten ID existiert.
-4. 1. Ist dies nicht der Fall, wird die Liste angelegt. 
-2. Ist dies der Fall, geht es weiter mit 5.
+4. 1. Ist dies nicht der Fall, wird die Liste angelegt. 2. Ist dies der Fall, geht es weiter mit 5.
 5. Der Dienstgeber prüftob sich die Tankstelle bereits in der Favoritenliste befindet.
-6a. Ist das der Fall, wird eine Meldung zurückgesendet die den Benutzer darauf hinweißt und der USe Case ist abgeschlossen.
+6. 1. Ist das der Fall, wird eine Meldung zurückgesendet die den Benutzer darauf hinweißt und der USe Case ist abgeschlossen.
 6b. Ist das nicht der Fall, geht es weiter mit 7.
 7. Die Tankstelle wird der Favoritenliste des Nutzers hinzugefügt.
 8. Der Dienstgeber antwortet auf den POST-Request mit der aktualisierten Liste damit der Nutzer diese nch einmal überprüfen kann.
