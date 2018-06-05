@@ -11,6 +11,8 @@
 HTTP Status Codes:
 | HTTP Status Codes | Reason |
 
+| ------------- |------------- |
+
 | 200 | Ok |
 
 | 201 | Erfolgreich erstellt |
