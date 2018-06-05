@@ -9,6 +9,7 @@
 | GET| /distance/  | Gibt Länge der Straßenstrecke zwischen dem Tandort und einer Tankstelle aus | json | json (Standort & Daten zur Identifizierung der Tankstelle) |
 
 HTTP Status Codes:
+
 | HTTP Status Codes | Reason |
 | ------------- |------------- |
 | 200 | Ok |
