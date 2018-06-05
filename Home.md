@@ -7,5 +7,9 @@
 * Volker Schäfer
 * Markus Alterauge 
 
-## Projektidee 
+##Projekt
+
+### Projektidee 
 * [ProjektIdee](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/wiki/Projektidee)
+
+
