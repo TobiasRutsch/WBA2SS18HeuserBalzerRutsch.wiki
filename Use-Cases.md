@@ -22,3 +22,10 @@ Ein Benutzer möchte eine Liste erstellen, in der eine kurze Übersicht über ei
 6b. Ist das nicht der Fall, geht es weiter mit 7.
 7. Die Tankstelle wird der Favoritenliste des Nutzers hinzugefügt.
 8. Der Dienstgeber antwortet auf den POST-Request mit der aktualisierten Liste damit der Nutzer diese nch einmal überprüfen kann.
+
+### Use Case 3: Anfordern der Favoritenliste
+Ein Benutzer möchte die aktuellen Daten der Tankstellen sehen, die sich in seiner Favoritenliste befinden.
+1. Mittels der ID sendet der Dienstnutzer eine GET-Anfrage an den Dienstgeber.
+2. Dieser überrüft mittels der ID, ob eine Liste für den Benutzer existiert.
+3a. Ist dies nicht der Fall, wird eine Statusmeldung an den Dienstnutzer gesendet um diesen darauf hinzuweisen und der USe Case ist abgeschlossen.
+3b. Ist dies der Fall, werden die aktuellen Daten zu den Takstellen aus der Favoritenliste ittels Tankerkönig API abgerufen und als Response an den Dienstnutzer gesendet.
