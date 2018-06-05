@@ -1,4 +1,4 @@
-##Favtank
+## Favtank
 Um die Liste der Favoritentankstellen aktuell zu halten müssen die Daten der Tankstellen in regelmäßigen Abständen von der Tankerkönig API bezogen und für die Clients gepublisht werden. Demnach sollen die die Clients ein subscribe für die jeweiligen Listen durchführen.
 
 Publish: /favtank/ - alle favoritenlisten werden aktualisiert
