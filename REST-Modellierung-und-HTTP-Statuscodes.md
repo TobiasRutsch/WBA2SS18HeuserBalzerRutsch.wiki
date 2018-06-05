@@ -10,12 +10,12 @@
 
 HTTP Status Codes:
 | HTTP Status Codes | Reason |
-| 200  | Ok | 
-| 201  | Erfolgreich erstellt | 
-| 204  | PUT / DELETE nicht durchführbar, NO Content | 
-| 400  | Die Anfrage-Nachricht war fehlerhaft aufgebaut. | 
-| 403  | Problem bei der Abfrage vom externen Webservice | 
-| 404  | Konnte nicht gefunden werden. | 
-| 406  | The requested representation format is not available. | 
-| 500  | Prozesserror | 
+| 200  | Ok |
+| 201  | Erfolgreich erstellt |
+| 204  | PUT / DELETE nicht durchführbar, NO Content |
+| 400  | Die Anfrage-Nachricht war fehlerhaft aufgebaut. |
+| 403  | Problem bei der Abfrage vom externen Webservice |
+| 404  | Konnte nicht gefunden werden. |
+| 406  | The requested representation format is not available. |
+| 500  | Prozesserror |
 
