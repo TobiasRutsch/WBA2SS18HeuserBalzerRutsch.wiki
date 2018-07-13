@@ -1,13 +1,13 @@
 
 | Methode | Ressource | Semantik | Content-Type(res) | Content-Type(req) |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| GET  | /optimal/  | Gibt die optimale(n) Tankstellen in Bezug auf Preis und Distanz aus | json | json (Standort) |
-| GET  | /favtank/  | Gibt die Tankstellen der Favoritenliste mit aktuellem Preis und Distanz aus | json | -json (NutzerID zur identifizierung der Liste) |
-| POST | /favtank/  | Fügt eine Tankstelle der Favoritenliste hinzu | json (Geänderte Daten zur Kontrolle) | json (NutzerID zur Identifizierung der Liste & Daten zur Identifizierung der Tankstelle) |
-| PUT | /favtank/  | Ändert die Favoritenliste  | json (Geänderte Daten zur Kontrolle) | json (NutzerID zur Identifizierung der Liste & Änderungsdaten) |
-| DEL | /favtank/  | Löscht eine Tankstelle aus der Favoritenliste | json (Geänderte Daten zur Kontrolle) | json (NutzerID zur Identifizierung der Liste & Daten zur Identifizierung der Tankstelle) |
-| GET| /distance/  | Gibt Länge der Straßenstrecke zwischen dem Standort und einer Tankstelle aus | json | json (Standort & Daten zur Identifizierung der Tankstelle) |
-| GET| /price/  | Gibt die Preisdaten einer Tankstelle aus (Literpreis, Distanz, Anfahrtskosten usw.)| json | json (Standort & Daten zur Identifizierung der Tankstelle) |
+| GET  | /optimal/  | Gibt die optimale(n) Tankstellen in Bezug auf Preis und Distanz aus | json | Standort(lng&lat),Benötigter Kraftstoff |
+| GET  | /favtank/*  | Gibt die Tankstellen der Favoritenliste mit aktuellem Preis und Distanz aus | json |NutzerID zur identifizierung der Liste, Benötigter Kraftstoff |
+| POST | /favtank/*  | Fügt eine Tankstelle der Favoritenliste hinzu | json (Geänderte Daten zur Kontrolle) |NutzerID zur identifizierung der Liste|
+| PUT | /favtank/*  | Ändert die Favoritenliste  | json (Geänderte Daten zur Kontrolle) |NutzerID zur identifizierung der Liste,Änderungsdaten |
+| DEL | /favtank/*  | Löscht eine Tankstelle aus der Favoritenliste | json (Geänderte Daten zur Kontrolle) | json NutzerID zur Identifizierung der Liste, Daten zur Identifizierung der Tankstelle |
+| GET| /distance/  | Gibt Länge der Straßenstrecke zwischen dem Standort und einer Tankstelle aus | json |Standort(lat&lng), Daten zur Identifizierung der Tankstelle) |
+| GET| /price/  | Gibt die Preisdaten einer Tankstelle aus (Literpreis, Distanz, Anfahrtskosten usw.)| json |Standort(lat&lng), Daten zur Identifizierung der Tankstelle, Benötigter Kraftstoff |
 
 HTTP Status Codes:
 
