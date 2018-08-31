@@ -1,5 +1,8 @@
 ## Optimal
 ### GET
+
+URL: `https://tankenistsuper.herokuapp.com/optimal//:lat,:lng,:verbrauch,:btype`
+
 Die GET-Funktion ermittelt zum Standort und den Verbrauchsdaten des Anfragenstellers die Wegkosten (berechnet aus Straßenentfernung und Verbrauch). Daraus wird eine Liste von "optimalen" Tankstellen ermittelt, die an den Anfragensteller zurückgesendet wird.
 Benötigt werden dafür folgende Übergabedaten:
 
@@ -28,8 +31,15 @@ Nun werden die Anfragen durchgeführt und berechnet. Dies geschieht mittels ` as
 Zum Schluss wird das Ergebnis an den Anfragensteller zurückgesendet.
 ![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-optimal-get6.PNG)
 
+Beispiel: 
+Request:`https://tankenistsuper.herokuapp.com/optimal/50.947702,6.913183,10,diesel`
+Response:
+
 ## Favtank
 ### GET
+
+URL: `https://tankenistsuper.herokuapp.com/favtank/:id`
+
 Gibt die Tankstellenfavoritenliste des Nutzers samt zugehörigen Daten aus. Dafür werden folgende parameter übergeben.
 
 * :id = Dem Nutzer zugeordnete ID mit der, die Favoritenliste des Nutzers identifiziert wird.
@@ -46,7 +56,13 @@ Anschließend wird eine Anfrage an die Tankerkönig-API durchgeführt, die alle 
 Mittels `async.series` wird auf das Ende der Anfrage gewartet, bevor die Daten an den Nutzer gesendet werden.
 ![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-favtank-get4.PNG)
 
+Beispiel: 
+Request:`https://tankenistsuper.herokuapp.com/favtank/1`
+Response:
+
 ### PUT
+URL: `https://tankenistsuper.herokuapp.com/favtank/:id`
+
 Diese Funktion erlaubt es dem Nutzer die Favoritenliste unter Angabe der ID zu verändern. Dabei werde die alten Daten überschrieben. Die neuen Daten werden im Body der Anfrage übergeben. Dies ergibt folgende Übergabe Parameter.
 
 * :id = ID der zu Ändernden Liste
@@ -59,7 +75,15 @@ Dabei wird der Bodyinhalt mittels `ajv.validate` auch auf die genaue Formatierun
 Nun wird die gesuchte Liste aus dem Datensatz gesucht, mit den neuen Daten überschrieben und zur Kontrolle zurückgesendet
 ![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-favtank-put2.PNG)
 
+Beispiel: 
+Request:`https://tankenistsuper.herokuapp.com/favtank/1`
+Body:
+Response:
+
 ### POST
+
+URL: `https://tankenistsuper.herokuapp.com/favtank/`
+
 Diese Funktion erlaubt es dem Nutzer eine neue Liste anzulegen. Dabei wird der Inhalt der Liste im Body übergeben.
 
 * Body = Inhalt der aktualisierten Favoritenliste in json
@@ -74,7 +98,14 @@ Nun wird im Datensatz die nächste freie ID ermittelt und die Liste unter dieser
 Zum Schluss wird die neue Liste mit der neuen ID an de Anfragensteller zurückgesendet.
 ![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-favtank-post3.PNG)
 
+Beispiel: 
+Request:`https://tankenistsuper.herokuapp.com/favtank/`
+Body:
+Response:
+
 ### DELETE
+
+URL: `https://tankenistsuper.herokuapp.com/favtank/:id`
 
 Diese Funktion löscht eine Favoritenliste aus dem Datensatz. Dafür muss die ID der zu löschenden Liste übergeben werden.
 
@@ -90,9 +121,17 @@ Nun wird die Liste aus dem Datensatz gesucht und entfernt. Dabei wird der Eintra
 Anschließend wird die gelöschte Liste an den Anfragensteller zurückgesndet. 
 ![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-favtank-del3.PNG)
 
+Beispiel: 
+Request:`https://tankenistsuper.herokuapp.com/favtank/1`
+Body:
+Response:
+
 ## Price
 
 ### GET
+
+URL: `https://tankenistsuper.herokuapp.com/favtank/:id,:lat,:lng`
+
 Diese Funktion berechnet einige Preisdaten für eine bestimmte Takstelle. Dafür werden der Standort des Anfragenstellers und die ID der zu überprüfenden Tankstelle benötigt.
 
 * :id = ID zur identifizierung der gesuchte Tankstelle
@@ -114,9 +153,13 @@ Zum Schluss werden die ausfühlichen Daten der Tankstelle von der Tankerkönig-A
 Zum Schluss werden diese Daten an den Anfragensteller zurückgesendet.
 ![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-price-get5.PNG)
 
+
+
 ## Distance
 
 ### GET
+
+URL: `https://tankenistsuper.herokuapp.com/favtank/:id,:lat,:lng`
 
 Diese Funktion berechnet die Straßendistanz einer bestimmten Takstelle zum Standort des Anfragenstellers. Dafür werden der Standort des Anfragenstellers und die ID der zu überprüfenden Takstelle benötigt.
 
