@@ -3,10 +3,10 @@
 Die GET-Funktion ermittelt zum Standort und den Verbrauchsdaten des Anfragenstellers die Wegkosten (berechnet aus Straßenentfernung und Verbrauch). Daraus wird eine Liste von "optimalen" Tankstellen ermittelt, die an den Anfragensteller zurückgesendet wird.
 Benötigt werden dafür folgende Übergabedaten:
 
-:lat = Längengrad
-:lng = Breitengrad
-:verbrauch = Verbrauch des Fahrzeugs
-:btype = Benötigter Kraftstoff
+* :lat = Längengrad
+* :lng = Breitengrad
+* :verbrauch = Verbrauch des Fahrzeugs
+* :btype = Benötigter Kraftstoff
 
 Dafür werden zunächst die Daten des Anfragenstellers entnommen.
 
