@@ -24,10 +24,52 @@ Zum Schluss wird das Ergebnis an den Anfragensteller zurückgesendet.
 
 ## Favtank
 ### GET
-Gibt die Tankstellenfavoritenliste des Nutzers samt zugehörigen Daten aus.
+Gibt die Tankstellenfavoritenliste des Nutzers samt zugehörigen Daten aus. Dafür werden folgende parameter übergeben.
+
+* :id = Dem Nutzer zugeordnete ID mit der, die Favoritenliste des Nutzers identifiziert wird.
+
+Zuerst wird der Parameter überprüft. Ist dieser fehlerhaft wird eine Fehlermeldung zurückgesendet.
+
+Nun wird die gesuchte Liste aus dem Datensatz gelesen.
+
+Anschließend wird eine Anfrage an die Tankerkönig-API durchgeführt, die alle Tankstellen der Liste abfragt.
+
+Mittels `async.series` wird auf das Ende der Anfrage gewartet, bevor die Daten an den Nutzer gesendet werden.
+
 ### PUT
+Diese Funktion erlaubt es dem Nutzer die Favoritenliste unter Angabe der ID zu verändern. Dabei werde die alten Daten überschrieben. Die neuen Daten werden im Body der Anfrage übergeben. Dies ergibt folgende Übergabe Parameter.
+
+* :id = ID der zu Ändernden Liste
+* Body = Inhalt der aktualisierten Favoritenliste in json
+
+Zuerst werden die Parameter auf ihre Richtigkeit überprüft.
+Dabei wird der Bodyinhalt mittels `ajv.validate` auch auf die genaue Formatierung überrüft. Ist ein Parameter nicht korrekt oder valide, wird eine entsprechende Fehlermeldung gesendet.
+
+Nun wird die gesuchte Liste aus dem Datensatz gesucht, mit den neuen Daten überschrieben und zur Kontrolle zurückgesendet
+
 ### POST
+Diese Funktion erlaubt es dem Nutzer eine neue Liste anzulegen. Dabei wird der Inhalt der Liste im Body übergeben.
+
+* Body = Inhalt der aktualisierten Favoritenliste in json
+
+Zuerst werden die Parameter auf ihre Richtigkeit überprüft.
+Dabei wird der Bodyinhalt mittels `ajv.validate` auch auf die genaue Formatierung überrüft. Ist ein Parameter nicht korrekt oder valide, wird eine entsprechende Fehlermeldung gesendet.
+
+Nun wird im Datensatz die nächste freie ID ermittelt und die Liste unter dieser ID gespeichert. 
+
+Zum Schluss wird die neue Liste mit der neuen ID an de Anfragensteller zurückgesendet.
+
 ### DELETE
+
+Diese Funktion löscht eine Favoritenliste aus dem Datensatz. Dafür muss die ID der zu löschenden Liste übergeben werden.
+
+* :id = ID der Favoritenliste die gelöscht werden soll
+
+Zuerst wirdüberprüft ob die ID gültig ist.
+
+Nun wird die Liste aus dem Datesatz gesucht und entfernt. Dabei wird der Eintrag lediglich geleert. Die ID kann nicht erneut vergeben werden. Das könnte man in der weiteren Entwicklung jedoch noch beheben.
+
+Anschließend wird die gelöschte Liste an den Anfragensteller zurückgesndet. 
 
 ## Price
 ## Distance
