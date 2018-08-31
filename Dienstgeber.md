@@ -72,4 +72,38 @@ Nun wird die Liste aus dem Datesatz gesucht und entfernt. Dabei wird der Eintrag
 Anschließend wird die gelöschte Liste an den Anfragensteller zurückgesndet. 
 
 ## Price
+
+### GET
+Diese Funktion berechnet einige Preisdaten für eine bestimmte Takstelle. Dafür werden der Standort des Anfragenstellers und die ID der zu überprüfenden Takstelle benötigt.
+
+* :id = ID zur identifizierung der gesuchte Tankstelle
+* :lat = Breitengrad des Anwenderstandorts
+* :lng = Längengrad des Anwenderstandorts
+
+Zuerst wird die werden die Parameter aufgenommen.
+
+Nun wird mittels Anfrage an die Tankerkönig-API der Standort der zu überprüfenden Takstelle geholt. 
+
+Diese werden verwendet um mittels Google-API die Daten wie Straßendistanz zu ermitteln.
+
+Zum Schluss werden die ausfühlichen Daten der Takstelle von der Tankerkönig-API abgefragt und die errechneten Daten werden ergänzt.
+
+Zum Schluss werden diese Daten an den Anfragensteller zurückgesendet.
+
 ## Distance
+
+### GET
+
+Diese Funktion berechnet die Straßendistanz ener bestimmter Takstelle zum Standort des Anfragenstellers. Dafür werden der Standort des Anfragenstellers und die ID der zu überprüfenden Takstelle benötigt.
+
+* :id = ID zur identifizierung der gesuchte Tankstelle
+* :lat = Breitengrad des Anwenderstandorts
+* :lng = Längengrad des Anwenderstandorts
+
+Zuerst wird die werden die Parameter aufgenommen.
+
+Nun wird mittels Anfrage an die Tankerkönig-API der Standort der zu überprüfenden Takstelle geholt. 
+
+Diese werden verwendet um mittels Google-API die Daten wie Straßendistanz zu ermitteln.
+
+Zum Schluss werden diese Daten an den Anfragensteller zurückgesendet.
