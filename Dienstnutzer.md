@@ -7,4 +7,9 @@ Die Daten werden im Dienstnutzer an den Dienstgeber übergeben, der die Antwort 
 
 
 ## Faye
-Der DN Server verfügt unter anderem über einen SUB/PUB Kanal, der unter /favtank/* (*für nutzerID) erreichbar ist unter der URL http://localhost:8080. Für den Server wurde das NPM Modul Faye benutzt, dass ein simples SUB/PUB Framework bietet. 
+Der DN Server verfügt unter anderem über einen SUB/PUB Kanal, der unter /favtank/* (*für nutzerID) erreichbar ist unter der URL http://localhost:8080. Für den Server wurde das NPM Modul Faye benutzt, dass ein simples SUB/PUB Framework bietet.
+
+## Anleitung
+
+1. Den Dienstgeber über node AbgabeMeilenstein2/Dienstgeber/server.js Aufrufen. Der Dienstnutzer ist nun unter http://localhost:3773 verfügbar. 
+2. Den Dienstnutzer über node AbgabeMeilenstein2/Dienstnutzer/dienstnutzer.js aufrufen.Er ist nun verfügbar unter http://localhost:8080
