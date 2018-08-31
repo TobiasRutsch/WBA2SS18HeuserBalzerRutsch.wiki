@@ -32,8 +32,12 @@ Zum Schluss wird das Ergebnis an den Anfragensteller zurückgesendet.
 ![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-optimal-get6.PNG)
 
 Beispiel: 
+
 Request:`https://tankenistsuper.herokuapp.com/optimal/50.947702,6.913183,10,diesel`
+
 Response:
+
+![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-optimal-get-bsp1.PNG)
 
 ## Favtank
 ### GET
@@ -57,8 +61,14 @@ Mittels `async.series` wird auf das Ende der Anfrage gewartet, bevor die Daten a
 ![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-favtank-get4.PNG)
 
 Beispiel: 
+
 Request:`https://tankenistsuper.herokuapp.com/favtank/1`
+
 Response:
+
+![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-favtank-post-bsp1.PNG)
+
+![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-favtank-get-bsp1.PNG)
 
 ### PUT
 URL: `https://tankenistsuper.herokuapp.com/favtank/:id`
@@ -76,9 +86,16 @@ Nun wird die gesuchte Liste aus dem Datensatz gesucht, mit den neuen Daten über
 ![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-favtank-put2.PNG)
 
 Beispiel: 
+
 Request:`https://tankenistsuper.herokuapp.com/favtank/1`
+
 Body:
+
+![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-favtank-post-bsp1.PNG)
+
 Response:
+
+![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-favtank-post-bsp1.PNG)
 
 ### POST
 
@@ -99,9 +116,16 @@ Zum Schluss wird die neue Liste mit der neuen ID an de Anfragensteller zurückge
 ![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-favtank-post3.PNG)
 
 Beispiel: 
+
 Request:`https://tankenistsuper.herokuapp.com/favtank/`
+
 Body:
+
+![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-favtank-post-bsp2.PNG)
+
 Response:
+
+![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-favtank-post-bsp1.PNG)
 
 ### DELETE
 
@@ -122,9 +146,12 @@ Anschließend wird die gelöschte Liste an den Anfragensteller zurückgesndet.
 ![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-favtank-del3.PNG)
 
 Beispiel: 
+
 Request:`https://tankenistsuper.herokuapp.com/favtank/1`
-Body:
+
 Response:
+
+![](https://github.com/TobiasRutsch/WBA2SS18HeuserBalzerRutsch/blob/master/bilder/dg-favtank-del-bsp.PNG)
 
 ## Price
 
